@@ -39,7 +39,7 @@ TON-Smart-Contract/
 
 1. **Clone the project:**
     ```bash
-    git clone <REPO_URL>
+    git clone https://github.com/defidragon2022/TON-Smart-Contract
     cd TON-Smart-Contract
     npm install
     ```
