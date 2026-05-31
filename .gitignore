@@ -1,0 +1,26 @@
+node_modules
+temp
+build
+dist
+.DS_Store
+package.ts
+
+# VS Code
+.vscode/*
+.history/
+*.vsix
+
+# IDEA files
+.idea
+
+# VIM
+Session.vim
+.vim/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.example
+
+
