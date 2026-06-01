@@ -4,6 +4,10 @@ build
 dist
 .DS_Store
 package.ts
+./dist
+./build
+*.log
+*.tsbuildinfo
 
 # VS Code
 .vscode/*
@@ -17,10 +21,13 @@ package.ts
 Session.vim
 .vim/
 
-# Environment variables
+# Other private editor folders
+.nvim/
+.emacs/
+.helix/
+
+#environment Variables
 .env
 .env.local
 .env.*.local
 .env.example
-
-

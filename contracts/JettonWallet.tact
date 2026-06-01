@@ -1,4 +1,7 @@
 
+import "./messages.tact";
+
+
 
 message(0x0f8a7ea5) TokenTransfer {
     queryId:             Int as uint64;
@@ -22,6 +25,7 @@ struct WalletData {
     master:     Address;
     walletCode: Cell;
 }
+
 
 
 contract JettonWallet {

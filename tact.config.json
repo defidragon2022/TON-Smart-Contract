@@ -2,9 +2,9 @@
   "$schema": "https://raw.githubusercontent.com/tact-lang/tact/main/src/config/configSchema.json",
   "projects": [
     {
-      "name": "JettonToken",
-      "path": "contracts/jetton_token.tact",
-      "output": "build\\JettonToken",
+      "name": "JettonMaster",
+      "path": "contracts/JettonMaster.tact",
+      "output": "build\\JettonMaster",
       "options": {
         "debug": false,
         "external": false
